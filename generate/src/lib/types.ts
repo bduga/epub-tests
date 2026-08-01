@@ -269,7 +269,7 @@ export namespace TESTED_BY {
     export function get_tester(t: TESTED_BY | undefined): string {
         // This is a bit loose; any string that is not "implementer" will lead to a third party flag.
         // But this looseness is not really harmful for our purposes...
-        return t !== undefined && `${t}` !== "implementer" ? "(tested by a third party)" : "";
+        return t !== undefined && t !== TESTED_BY.IMPLEMENTERh ? "(tested by a third party)" : "";
     }
 }
 
